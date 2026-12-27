@@ -1,0 +1,4 @@
+asset,total_alerts,fp_candidates,high_sev,med_sev,low_sev,allow_cnt,deny_cnt,review_cnt,fp_rate_pct
+LAB-01,8,2,3,3,2,1,2,5,25.0
+LAB-02,10,4,4,0,6,5,1,4,40.0
+LAB-03,6,1,3,1,2,1,2,3,16.7

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 records grouped across LAB-01, LAB-02, LAB-03 with 0 missing values","24 records grouped (LAB-01: 8, LAB-02: 10, LAB-03: 6); 0 missing values",PASS,working_practice_data.csv & asset_alert_summary.csv
+T02,Missing or empty input,Missing/empty asset or decision is flagged without silent imputation,Null/blank asset/decision check flags incomplete rows; raw CSV untouched,PASS,Validation script check on synthetic empty-asset row
+T03,Constraint violation,Invalid severity/decision or contradictory access_denied+allow is flagged,"Flagged EVENT-0001 (access_denied + allow), EVENT-0004/0022 (high + allow), EVENT-0002/0011 (low + deny)",PASS,alert_analysis_by_asset.csv
